@@ -1,8 +1,13 @@
 # Execution workflow overview
 
-The program execution workflow is controlled by a main controller, and follows cyclic pattern. Each cycle corresponds to the execution of 1 command.
+The program execution workflow is controlled by a main controller, and follows cyclic pattern. Each cycle corresponds to the execution of 1 command. The diagram below illustrates the cyclic execution of the program:
 
-- receive: The main controller receives and stacks commands issued by the views and produced by the dedicated controllers.
+![Overview of the execution workflow](https://github.com/christian-debray/oc-chessclub/wiki/diagrams/MVC-execution-flow-overview.svg)  
+_Illustration of the execution workflow, using the command pattern in an MVC architecture_
+
+### Description of the cycle:
+
+- receive(): The main controller receives and stacks commands issued by the views and produced by the dedicated controllers.
 - The main controller pops the top-most command found in its commands stack.
 - execute(): The main controller executes the command found in the stack
 - launch(): Most commands require a specialized controller. The main controller instanciates (loads) the dedicated controller and injects references to required repositories.
@@ -15,6 +20,3 @@ The program execution workflow is controlled by a main controller, and follows c
 
 The main controller keeps running the main loop until no more commands are found.
 
-
-
-![Overview of the execution workflow](https://github.com/christian-debray/oc-chessclub/wiki/diagrams/MVC-execution-flow-overview.svg)
