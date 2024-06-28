@@ -1,0 +1,1 @@
+![Full user flow diagram: Manage Tournaments](https://github.com/christian-debray/oc-chessclub/wiki/diagrams/flow-03_Manage_tournament_userflow.svg)
