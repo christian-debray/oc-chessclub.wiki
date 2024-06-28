@@ -1,0 +1,1 @@
+![Full user flow diagram of the main menu in the chessclub app](https://github.com/christian-debray/oc-chessclub/wiki/diagrams/flow-02_Manage_players_userflow.svg)
