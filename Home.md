@@ -6,6 +6,5 @@ This wiki documents the project with diagrams and texts taken from a presentatio
 
 The presentation describes the application workflow and provides an overview of its general architecture.
 
-Most texts are written in french (and I may not translate them).
 
 
