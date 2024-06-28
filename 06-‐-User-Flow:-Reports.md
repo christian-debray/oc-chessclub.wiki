@@ -1,0 +1,1 @@
+![Full user flow diagram: Reports](https://github.com/christian-debray/oc-chessclub/wiki/diagrams/flow-05_Reports_userflow.svg)
